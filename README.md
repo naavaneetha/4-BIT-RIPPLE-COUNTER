@@ -63,5 +63,6 @@ endmodule
 ![442488250-11acf46f-2885-4477-a785-92d76b615a3a](https://github.com/user-attachments/assets/286fbc87-b126-4583-b016-e3034cb7ff01)
 
 **RESULTS**
+
 Thus the Synchronous 3 bit Up counter is implemeted and verified.
 
