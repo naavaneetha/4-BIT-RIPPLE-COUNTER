@@ -57,7 +57,9 @@ endmodule
 **TIMING DIGRAMS FOR 4 Bit Ripple Counter**
 ![442488234-02dd110f-c4ab-4b5e-a7ba-32ea3ba8c050](https://github.com/user-attachments/assets/1a8ebf34-d315-4c60-b88d-790bef449c49)
 
+
 **TRUTH TABLE**
+
 ![442488250-11acf46f-2885-4477-a785-92d76b615a3a](https://github.com/user-attachments/assets/286fbc87-b126-4583-b016-e3034cb7ff01)
 
 **RESULTS**
