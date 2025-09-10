@@ -23,18 +23,46 @@ In timing diagram Q0 is changing as soon as the negative edge of clock pulse is 
 ![image](https://github.com/naavaneetha/4-BIT-RIPPLE-COUNTER/assets/154305477/85e1958a-2fc1-49bb-9a9f-d58ccbf3663c)
 
 **Procedure**
-
-/* write all the steps invloved */
+1.Open Quartus software and create a new Verilog file. Paste the code and save it.
+2.Compile the program to check for errors.
+3.Generate the RTL schematic via the RTL Viewer and save the logic diagram.
+4.Use the Waveform Editor to assign nodes for clk, rstn, and out.
+5.Simulate the design with different clk and rstn combinations to generate the timing diagram, and save the results.
 
 **PROGRAM**
+```
+Program for flipflops and verify its truth table in quartus using Verilog programming. 
 
-/* Program for 4 Bit Ripple Counter and verify its truth table in quartus using Verilog programming.
+Developed by: Elamaran S E
+RegisterNumber: 212222230036
+```
+```
+module exp11(out,clk,rstn);
+input clk,rstn;
+output reg [3:0]out;
+always @ (posedge clk)
+begin
+	if(!rstn)
+		out<=0;
+	else
+		out <= out+1;
+end
+endmodule
+```
 
- Developed by: RegisterNumber:
-*/
 
 **RTL LOGIC FOR 4 Bit Ripple Counter**
+![442488228-d3e569d8-2b66-450e-b37a-fadf29de4713](https://github.com/user-attachments/assets/331f3f5d-447b-4feb-bed8-382a908a2414)
 
 **TIMING DIGRAMS FOR 4 Bit Ripple Counter**
+![442488234-02dd110f-c4ab-4b5e-a7ba-32ea3ba8c050](https://github.com/user-attachments/assets/1a8ebf34-d315-4c60-b88d-790bef449c49)
+
+
+**TRUTH TABLE**
+
+![442488250-11acf46f-2885-4477-a785-92d76b615a3a](https://github.com/user-attachments/assets/286fbc87-b126-4583-b016-e3034cb7ff01)
 
 **RESULTS**
+
+Thus the Synchronous 3 bit Up counter is implemeted and verified.
+
