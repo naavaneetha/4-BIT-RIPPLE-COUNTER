@@ -27,14 +27,18 @@ In timing diagram Q0 is changing as soon as the negative edge of clock pulse is 
 /* write all the steps invloved */
 
 **PROGRAM**
+<img width="1920" height="1080" alt="ex12,program" src="https://github.com/user-attachments/assets/3186126f-a741-4170-bf49-f4ece940ee73" />
 
 /* Program for 4 Bit Ripple Counter and verify its truth table in quartus using Verilog programming.
 
- Developed by: RegisterNumber:
+ Developed by:d.sanjutha RegisterNumber:25015927
 */
 
 **RTL LOGIC FOR 4 Bit Ripple Counter**
+<img width="1920" height="1080" alt="ex12,output" src="https://github.com/user-attachments/assets/c0333792-854c-4984-a026-ea44d3bf7626" />
 
 **TIMING DIGRAMS FOR 4 Bit Ripple Counter**
+<img width="1920" height="1080" alt="ex12,wave" src="https://github.com/user-attachments/assets/c2ef6a70-401c-42fe-923f-023be6ba0f06" />
 
 **RESULTS**
+Thus, implement 4 Bit Ripple Counter using verilog and validating their functionality using their functional tables
